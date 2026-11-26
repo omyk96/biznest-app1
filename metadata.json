@@ -1,0 +1,6 @@
+{
+  "name": "BizNest",
+  "description": "Your Business. Your Digital Presence. All-in-one digital assistant for small businesses in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
